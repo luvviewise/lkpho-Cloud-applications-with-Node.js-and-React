@@ -12,7 +12,7 @@ function readFile1(filename1) {
     console.log("\n\nThe content of the file is \n\n" + data);
     console.log("Completed reading file1");
 }
- 
+
 // Function to read the second file synchronously
 function readFile2(filename2) {
     // Reading the file Synchronously - Blocking rest of execution
